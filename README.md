@@ -1,6 +1,7 @@
 # Dev City – Seletor de Personagem
 
 **Ver funcionando:** https://projeto-gta-vi.netlify.app/
+
 ![Tela do Projeto GTA](gta.jfif)
 
 Seletor de personagem interativo feito com HTML, CSS e JavaScript.
