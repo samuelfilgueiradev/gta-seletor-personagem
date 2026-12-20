@@ -1,5 +1,7 @@
 # Dev City – Seletor de Personagem
 
+**Ver funcionando:** https://samuelfilgueiradev.github.io/gasto-na-foto/
+
 Seletor de personagem interativo feito com HTML, CSS e JavaScript.
 
 ## O que aprendi
