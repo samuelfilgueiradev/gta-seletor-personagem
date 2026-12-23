@@ -2,6 +2,8 @@
 
 Seletor de personagem interativo feito com HTML, CSS e JavaScript, com o tema Dev City.
 
+**Ver funcionando:** https://projeto-gta-vi.netlify.app/
+
 ![Tela do seletor de personagem](gta.jfif)
 
 **Ver funcionando:** [projeto-gta-vi.netlify.app](https://projeto-gta-vi.netlify.app/)
@@ -19,6 +21,9 @@ Mostra uma tela onde a pessoa escolhe um personagem, no estilo de seleção de j
 ## Como foi feito
 
 Este projeto foi feito durante o evento **Missão Programação com IA do Zero**, da Dev Club. Eu acompanhei a aula ao vivo e escrevi o código no meu próprio computador, enquanto o professor explicava. Quando aparecia um erro, como uma vírgula faltando ou um trecho de código errado, eu mesmo encontrava e corrigia.
+
+## Tecnologias
+HTML, CSS e JavaScript
 
 ## O que eu aprendi
 
